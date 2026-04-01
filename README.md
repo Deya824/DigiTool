@@ -1,12 +1,20 @@
-# React + Vite
+DigiTool
+A modern, responsive web application designed for browsing and purchasing premium digital tools, featuring an interactive shopping cart and real-time user notifications.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Features
+Interactive Shopping Cart - Users can add products to their cart, remove items, and see the total price update instantly.
 
-Currently, two official plugins are available:
+Component-Based Architecture - Includes dedicated, reusable components for Pricing, Step-by-step guides, and Product displays.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Real-Time Notifications - Integrated toast alerts provide immediate feedback for adding/removing items and proceeding to checkout.
 
-## Expanding the ESLint configuration
+Technology Stack
+This project was built using the following technologies:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React.js - Used for building the user interface and managing the application state.
+
+Vite - Used as the build tool and development server for fast performance.
+
+Tailwind CSS - Used for rapid, responsive styling across all components.
+
+React Toastify - Used for displaying non-intrusive popup alerts.
